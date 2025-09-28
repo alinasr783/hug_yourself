@@ -15,7 +15,7 @@ export async function editImageWithGemini(
     // For now, return null to show the error handling
     // In real implementation, this would call the Gemini API
     // and return the generated image as base64 string
-    console.warn('Mock implementation: Gemini service not yet implemented');
+    console.log('تحذير: خدمة الذكاء الاصطناعي غير مفعلة حالياً');
     
     // Return null to trigger the error handling in the UI
     return null;

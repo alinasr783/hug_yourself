@@ -1,0 +1,25 @@
+Download the React DevTools for a better development experience: https://react.dev/link/react-devtools
+WebSocketClient.js:13 WebSocket connection to 'wss://4013516d-552e-4759-a8d8-c793e5dd51ed-00-3oz3gwvzr3zw0.riker.replit.dev:5000/ws' failed: 
+WebSocketClient @ WebSocketClient.js:13Understand this error
+WebSocketClient.js:13 WebSocket connection to 'wss://4013516d-552e-4759-a8d8-c793e5dd51ed-00-3oz3gwvzr3zw0.riker.replit.dev:5000/ws' failed: 
+WebSocketClient @ WebSocketClient.js:13Understand this error
+WebSocketClient.js:13 WebSocket connection to 'wss://4013516d-552e-4759-a8d8-c793e5dd51ed-00-3oz3gwvzr3zw0.riker.replit.dev:5000/ws' failed: 
+WebSocketClient @ WebSocketClient.js:13Understand this error
+WebSocketClient.js:13 WebSocket connection to 'wss://4013516d-552e-4759-a8d8-c793e5dd51ed-00-3oz3gwvzr3zw0.riker.replit.dev:5000/ws' failed: 
+WebSocketClient @ WebSocketClient.js:13Understand this error
+WebSocketClient.js:13 WebSocket connection to 'wss://4013516d-552e-4759-a8d8-c793e5dd51ed-00-3oz3gwvzr3zw0.riker.replit.dev:5000/ws' failed: 
+WebSocketClient @ WebSocketClient.js:13Understand this error
+WebSocketClient.js:13 WebSocket connection to 'wss://4013516d-552e-4759-a8d8-c793e5dd51ed-00-3oz3gwvzr3zw0.riker.replit.dev:5000/ws' failed: 
+WebSocketClient @ WebSocketClient.js:13Understand this error
+WebSocketClient.js:13 WebSocket connection to 'wss://4013516d-552e-4759-a8d8-c793e5dd51ed-00-3oz3gwvzr3zw0.riker.replit.dev:5000/ws' failed: 
+WebSocketClient @ WebSocketClient.js:13Understand this error
+WebSocketClient.js:13 WebSocket connection to 'wss://4013516d-552e-4759-a8d8-c793e5dd51ed-00-3oz3gwvzr3zw0.riker.replit.dev:5000/ws' failed: 
+WebSocketClient @ WebSocketClient.js:13Understand this error
+WebSocketClient.js:13 WebSocket connection to 'wss://4013516d-552e-4759-a8d8-c793e5dd51ed-00-3oz3gwvzr3zw0.riker.replit.dev:5000/ws' failed: 
+WebSocketClient @ WebSocketClient.js:13Understand this error
+WebSocketClient.js:13 WebSocket connection to 'wss://4013516d-552e-4759-a8d8-c793e5dd51ed-00-3oz3gwvzr3zw0.riker.replit.dev:5000/ws' failed: 
+WebSocketClient @ WebSocketClient.js:13Understand this error
+WebSocketClient.js:13 WebSocket connection to 'wss://4013516d-552e-4759-a8d8-c793e5dd51ed-00-3oz3gwvzr3zw0.riker.replit.dev:5000/ws' failed: 
+WebSocketClient @ WebSocketClient.js:13Understand this error
+geminiService.ts:18 Mock implementation: Gemini service not yet implemented
+editImageWithGemini @ geminiService.ts:18Understand this warning

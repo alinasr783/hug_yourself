@@ -1,0 +1,5 @@
+{
+  "name": "Copy of احضن نفسك",
+  "description": "An application that uses Gemini to merge two photos - one of you as an adult and one as a child - into a single image where your adult self is hugging your child self.",
+  "requestFramePermissions": []
+}

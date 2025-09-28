@@ -4,7 +4,7 @@ import type { UploadedImage } from './types';
 import { editImageWithGemini } from './services/geminiService';
 import ImageUploader from './components/ImageUploader';
 import Spinner from './components/Spinner';
-import { SparklesIcon, ResultIcon, DownloadIcon } from './components/Icons';
+import { SparklesIcon, ResultIcon, DownloadIcon } from './components/icons';
 
 const App: React.FC = () => {
   const [adultImage, setAdultImage] = useState<UploadedImage | null>(null);
